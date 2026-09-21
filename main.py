@@ -5,7 +5,7 @@ Human Behavior Detection and Alert System
 
 This is the main application that orchestrates the entire system:
 1. Extract frames from videos
-2. Extract pose keypoints from frames
+2. Extract pose keypoints from frames 
 3. Classify behaviors using AI
 4. Trigger alerts for suspicious behaviors
 5. Provide chatbot interface for queries
